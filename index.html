@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>javascript</title>
+    </head>
+    <body>
+        <h1>click here!</h1>
+
+
+        <script>
+            function blue(){
+                console.log("I am blue")
+            }
+
+            function purple(){
+                    console.log("I am purple")
+            }
+
+            function red(){
+                        console.log("I am red")
+            }
+
+
+          purple() 
+          red()     
+        </script>
+    </body>
+
+    <body>
+        <h2>language</h2>
+        <h2 id="result1"></h2>
+        <h2 id="result2"></h2>
+        <h2 id="result3"></h2>
+        <h2 id="result4"></h2>
+        <h2 id="result5"></h2>
+
+        <script>
+
+            var languages=["javascript", "python", "java", "c++", "c#"];
+
+            var days=["monday", "tuesday", "wednesday", "thursday", "friday"];
+
+            
+                languages.pop()
+                document.getElementById("result1").innerHTML = languages;
+
+                days.push()
+                document.getElementById("result2").innerHTML = days;
+
+                languages.shift()
+                document.getElementById("result3").innerHTML = languages;
+
+                languages.unshift()
+                document.getElementById("result4").innerHTML = languages;
+
+                var merged = languages.concat(days)
+                document.getElementById("result5").innerHTML = merged
+
+        </script>
+
+
+    </body>
+</html>
